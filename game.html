@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guess the Number</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Let the guessing begin! 🔢</h1>
+        <p id="feedback">I’m holding a number in my mind... Will you outsmart me?</p>
+        <p>You have <span id="chances">10</span> chances to guess it right. Think wisely! 💡</p>
+        <input type="number" id="guessInput" min="1" max="100" placeholder="Enter your guess">
+        <button id="submitGuess">Submit Guess</button>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>
+
